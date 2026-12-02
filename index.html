@@ -1,2 +1,390 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Mohamed Yasir | Portfolio</title><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/favicon.ico"><style></style></head><body><main data-gitskins-canonical-runtime="poster" data-github-username="mohamedyasir-006"></main><a data-gitskins-credit href="https://www.gitskins.com/portfolio?utm_source=portfolio_credit&amp;utm_medium=referral&amp;utm_content=mohamedyasir-006" style="position:fixed;right:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(10,15,12,.78);color:#e8f5ec;font:600 11px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)">Built with GitSkins</a>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Yasir | Software Engineer & Full-Stack Developer</title>
+<meta name="description" content="Mohamed Yasir — Software Development Engineer and Full-Stack Developer building reliable AI agent systems, evaluation tooling, and scalable web applications.">
+<meta name="theme-color" content="#080a09">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#080a09;
+    --panel:#0f1310;
+    --line:rgba(255,255,255,.09);
+    --text:#f2f5f2;
+    --muted:#8b948d;
+    --accent:#2563eb;
+    --accent-soft:#60a5fa;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(900px 520px at 82% -12%, rgba(37,99,235,.20), transparent 62%),
+      radial-gradient(720px 460px at -8% 18%, rgba(37,99,235,.09), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--accent);color:#fff}
+  a{color:inherit}
+  .container{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(8,10,9,.72);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;gap:24px}
+  .brand{
+    font-family:"Anton",Arial,sans-serif;font-size:1.4rem;letter-spacing:.02em;
+    text-decoration:none;line-height:1;
+  }
+  .brand span{color:var(--accent-soft)}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{
+    font-size:.82rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);text-decoration:none;transition:color .2s ease;
+  }
+  .nav-links a:hover{color:var(--text)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;
+    border:1px solid var(--line);font-size:.78rem;font-weight:600;letter-spacing:.04em;
+    text-decoration:none;color:var(--text);white-space:nowrap;transition:border-color .2s,background .2s;
+  }
+  .nav-cta:hover{border-color:var(--accent);background:rgba(37,99,235,.12)}
+  .nav-cta .dot{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero-word{
+    position:absolute;top:clamp(18px,3vw,48px);left:50%;transform:translateX(-50%);
+    width:100%;text-align:center;white-space:nowrap;
+    font-family:"Anton",Arial,sans-serif;
+    font-size:clamp(5.5rem,22vw,21rem);line-height:.78;letter-spacing:-.01em;
+    color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.10);
+    pointer-events:none;user-select:none;z-index:0;
+  }
+  .hero-grid{
+    position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;
+    gap:clamp(28px,4vw,56px);align-items:center;
+    padding:clamp(64px,8vw,112px) 0 clamp(56px,7vw,88px);
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;
+    font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+  }
+  .eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent-soft);box-shadow:0 0 12px var(--accent-soft)}
+  h1{
+    margin:0;font-family:"Anton",Arial,sans-serif;font-weight:400;
+    font-size:clamp(3.4rem,7.6vw,6.8rem);line-height:.9;letter-spacing:.005em;
+  }
+  h1 .accent{color:var(--accent-soft)}
+  .lede{
+    max-width:46ch;margin:24px 0 0;color:#c9d2cb;
+    font-size:clamp(1rem,1.35vw,1.18rem);line-height:1.65;
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;
+    font-size:.9rem;font-weight:600;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease;
+  }
+  .btn.primary{background:var(--accent);color:#fff;box-shadow:0 10px 30px rgba(37,99,235,.28)}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(37,99,235,.4)}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .btn.ghost:hover{border-color:var(--accent);background:rgba(37,99,235,.1);transform:translateY(-2px)}
+  .stats{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,40px);margin:46px 0 0;padding:0;list-style:none}
+  .stats .value{font-family:"Anton",Arial,sans-serif;font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1}
+  .stats .label{display:block;margin-top:7px;font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  .portrait{position:relative;justify-self:end;width:min(400px,100%)}
+  .portrait-glow{
+    position:absolute;inset:-34px;border-radius:50%;
+    background:radial-gradient(circle at 55% 35%,rgba(37,99,235,.5),transparent 68%);
+    filter:blur(34px);z-index:0;
+  }
+  .portrait-frame{
+    position:relative;z-index:1;border-radius:26px;overflow:hidden;
+    border:1px solid var(--line);background:linear-gradient(160deg,#16201a,#0b0f0c);
+    aspect-ratio:1/1.08;
+  }
+  .portrait-frame img{
+    width:100%;height:100%;object-fit:cover;display:block;
+    filter:grayscale(18%) contrast(1.05);transition:filter .5s ease,transform .6s ease;
+  }
+  .portrait-frame:hover img{filter:grayscale(0) contrast(1.05);transform:scale(1.035)}
+  .portrait-badge{
+    position:absolute;left:14px;right:14px;bottom:14px;z-index:2;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.14);
+    background:rgba(8,10,9,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  }
+  .portrait-badge strong{font-size:.86rem;font-weight:600}
+  .portrait-badge span{display:inline-flex;align-items:center;gap:6px;font-size:.7rem;color:#c9d2cb;letter-spacing:.06em;text-transform:uppercase}
+  .portrait-badge span::before{content:"";width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 8px #3ddc84}
+
+  .ticker{border-bottom:1px solid var(--line);overflow:hidden;padding:20px 0;background:rgba(255,255,255,.015)}
+  .ticker-track{display:flex;width:max-content;animation:scroll 38s linear infinite}
+  .ticker-track span{
+    font-family:"Anton",Arial,sans-serif;font-size:1.02rem;letter-spacing:.06em;
+    text-transform:uppercase;color:rgba(242,245,242,.72);padding:0 26px;white-space:nowrap;
+  }
+  .ticker-track span::after{content:"✳";margin-left:52px;color:var(--accent-soft)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  section{padding:clamp(64px,9vw,110px) 0}
+  .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:clamp(32px,5vw,56px)}
+  .sec-eyebrow{margin:0 0 14px;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-soft)}
+  h2{margin:0;font-family:"Anton",Arial,sans-serif;font-weight:400;font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1;letter-spacing:.005em}
+  .sec-note{max-width:38ch;margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+
+  .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:start}
+  .card{
+    display:block;position:relative;padding:clamp(22px,2.6vw,30px);
+    border:1px solid var(--line);border-radius:22px;text-decoration:none;color:inherit;
+    background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.008));
+    transition:border-color .25s ease,transform .25s ease,background .25s ease;
+  }
+  .card:hover{border-color:rgba(96,165,250,.55);transform:translateY(-4px);background:linear-gradient(180deg,rgba(37,99,235,.10),rgba(255,255,255,.008))}
+  .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+  .card-num{font-size:.74rem;font-weight:600;letter-spacing:.16em;color:var(--muted)}
+  .card-arrow{font-size:1.1rem;color:var(--accent-soft);transition:transform .25s ease}
+  .card:hover .card-arrow{transform:translate(3px,-3px)}
+  .card h3{margin:0 0 12px;font-family:"Anton",Arial,sans-serif;font-weight:400;font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.12}
+  .card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.62}
+  .card-meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;font-size:.74rem;color:#a9b3ac}
+  .card-meta .lang{display:inline-flex;align-items:center;gap:7px}
+  .card-meta .lang::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent-soft)}
+  .card-meta .star::before{content:"★ ";color:#f5c542}
+  @media (min-width:880px){
+    .work-grid>.card:nth-child(2n){margin-top:52px}
+    .work-grid{padding-bottom:52px}
+  }
+
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,64px);align-items:start}
+  .about-copy p{margin:0 0 18px;color:#b9c3bc;font-size:1.02rem;line-height:1.75}
+  .about-copy p strong{color:var(--text);font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+  .chip{padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:.74rem;color:#c9d2cb;background:rgba(255,255,255,.02)}
+  .langs{padding:26px;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+  .langs h3{margin:0 0 22px;font-size:.74rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .lang{margin-bottom:18px}
+  .lang:last-child{margin-bottom:0}
+  .lang-head{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:8px}
+  .lang-head span:last-child{color:var(--muted)}
+  .bar{height:6px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-soft))}
+
+  .contact-card{
+    position:relative;overflow:hidden;text-align:center;
+    padding:clamp(44px,7vw,84px) clamp(24px,5vw,64px);border:1px solid var(--line);border-radius:30px;
+    background:
+      radial-gradient(620px 300px at 50% 0%,rgba(37,99,235,.28),transparent 70%),
+      linear-gradient(180deg,#0f1411,#0a0d0b);
+  }
+  .contact-card h2{font-size:clamp(2.3rem,5.4vw,4.2rem)}
+  .contact-card p{max-width:52ch;margin:20px auto 0;color:#b9c3bc;line-height:1.7}
+  .contact-card .actions{justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:30px 0}
+  .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:.78rem;color:var(--muted)}
+  .foot a{color:#b9c3bc;text-decoration:none}
+  .foot a:hover{color:var(--accent-soft)}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .nav-links{display:none}
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .portrait{justify-self:start;width:min(360px,100%)}
+    .work-grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .nav-cta{padding:9px 13px;font-size:.72rem}
+    .stats{gap:20px}
+    .hero-word{top:8vw}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .ticker-track{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn,.card,.portrait-frame img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">MY<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/MohamedYasir-006" target="_blank" rel="noopener">
+      <span class="dot" aria-hidden="true"></span> Open to Opportunities
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-word" aria-hidden="true">ENGINEER</div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Software Development Engineer · Full-Stack Developer</p>
+        <h1>Mohamed<br>Yasir<span class="accent">.</span></h1>
+        <p class="lede">Building reliable AI agent systems, evaluation tooling, and full-stack software with a focus on architectural integrity and clean engineering.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Selected Work <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="https://github.com/MohamedYasir-006" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="stats">
+          <li><span class="value">23</span><span class="label">Repositories</span></li>
+          <li><span class="value">232</span><span class="label">Contributions</span></li>
+          <li><span class="value">2</span><span class="label">Day Streak</span></li>
+          <li><span class="value">2</span><span class="label">Stars</span></li>
+        </ul>
+      </div>
+      <figure class="portrait" style="margin:0">
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <img src="https://avatars.githubusercontent.com/u/177824004?u=51a1fe518bc0ec417b6a05c11240b9138c51f63b&amp;v=4" alt="Portrait of Mohamed Yasir" loading="eager" onerror="this.style.display='none'">
+          <div class="portrait-badge">
+            <strong>Mohamed Yasir</strong>
+            <span>Available</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Next.js</span><span>React</span><span>PyTorch</span><span>Machine Learning</span><span>AI Agents</span><span>MongoDB</span><span>Pandas &amp; NumPy</span>
+      <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Next.js</span><span>React</span><span>PyTorch</span><span>Machine Learning</span><span>AI Agents</span><span>MongoDB</span><span>Pandas &amp; NumPy</span>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-eyebrow">Selected Work</p>
+          <h2>Systems built to hold up.</h2>
+        </div>
+        <p class="sec-note">Agent governance, deterministic evaluation, language models, and AI-driven platforms.</p>
+      </div>
+      <div class="work-grid">
+        <a class="card reveal" href="https://github.com/MohamedYasir-006/AgentGuard" target="_blank" rel="noopener">
+          <div class="card-top"><span class="card-num">01</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <h3>AgentGuard Governance Control Plane</h3>
+          <p>An AI-agent governance, security, and observability control plane implemented in Python.</p>
+          <div class="card-meta"><span class="lang">Python</span><span class="star">1</span><span>0 forks</span></div>
+        </a>
+        <a class="card reveal" href="https://github.com/MohamedYasir-006/Nexus-Agent-Evaluation" target="_blank" rel="noopener">
+          <div class="card-top"><span class="card-num">02</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <h3>Nexus Agent Evaluation Engine</h3>
+          <p>A deterministic, dependency-free Python evaluator for declared AI-agent outputs, with regression tests and a GitHub Action.</p>
+          <div class="card-meta"><span class="lang">Python</span><span class="star">0</span><span>0 forks</span></div>
+        </a>
+        <a class="card reveal" href="https://github.com/MohamedYasir-006/My-tiny-GPT" target="_blank" rel="noopener">
+          <div class="card-top"><span class="card-num">03</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <h3>My-tiny-GPT Language Model</h3>
+          <p>A character-level GPT built from scratch in PyTorch and trained on the Tiny Shakespeare dataset.</p>
+          <div class="card-meta"><span class="lang">Python</span><span class="star">0</span><span>0 forks</span></div>
+        </a>
+        <a class="card reveal" href="https://github.com/Mohammed-Fareed-0561/KRISHIVERSE" target="_blank" rel="noopener">
+          <div class="card-top"><span class="card-num">04</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          <h3>KRISHIVERSE</h3>
+          <p>An offline-first AI agricultural platform combining RAG, crop disease detection, and intelligent farming recommendations.</p>
+          <div class="card-meta"><span class="lang">JavaScript</span><span class="star">1</span><span>0 forks</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-eyebrow">About</p>
+          <h2>Reliability is the feature.</h2>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p><strong>Mohamed Yasir</strong> builds AI infrastructure, agent governance systems, and scalable web applications. His work spans Python-based AI agent security, deterministic evaluation pipelines, generative language models, and modular frontend architectures.</p>
+          <p>He works primarily in TypeScript, JavaScript, and Python, with a strong emphasis on system reliability, architectural integrity, and clean engineering — shipping software that is as maintainable as it is ambitious.</p>
+          <div class="chips" aria-label="Skills">
+            <span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Next.js</span><span class="chip">React.js</span><span class="chip">PyTorch</span><span class="chip">Machine Learning</span><span class="chip">AI Agents</span><span class="chip">MongoDB</span><span class="chip">Pandas &amp; NumPy</span>
+          </div>
+        </div>
+        <aside class="langs reveal" aria-label="Language breakdown">
+          <h3>Language breakdown</h3>
+          <div class="lang"><div class="lang-head"><span>TypeScript</span><span>46%</span></div><div class="bar"><i style="width:46%"></i></div></div>
+          <div class="lang"><div class="lang-head"><span>Python</span><span>37%</span></div><div class="bar"><i style="width:37%"></i></div></div>
+          <div class="lang"><div class="lang-head"><span>JavaScript</span><span>10%</span></div><div class="bar"><i style="width:10%"></i></div></div>
+          <div class="lang"><div class="lang-head"><span>CSS</span><span>5%</span></div><div class="bar"><i style="width:5%"></i></div></div>
+          <div class="lang"><div class="lang-head"><span>Other</span><span>2%</span></div><div class="bar"><i style="width:2%"></i></div></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <p class="sec-eyebrow">Let's talk</p>
+        <h2>Let's build something<br>that holds up.</h2>
+        <p>Open to opportunities in software engineering, AI infrastructure, and full-stack development. The fastest way to reach me is on GitHub.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/MohamedYasir-006" target="_blank" rel="noopener">Connect on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#work">View Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <span>© <span id="year">2026</span> Mohamed Yasir. All rights reserved.</span>
+    <span>Portfolio generated with <a href="https://www.gitskins.com/portfolio?utm_source=portfolio_credit&amp;utm_medium=referral&amp;utm_content=mohamedyasir-006" target="_blank" rel="noopener">GitSkins</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
